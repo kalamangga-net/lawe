@@ -50,11 +50,11 @@ Node A      Node B
 
 ## Documentation
 
-- docs/DEVELOPMENT.md
-- docs/ARCHITECTURE.md
-- docs/API.md
-- docs/PLUGIN.md
-- docs/SECURITY.md
+- [docs/DEVELOPMENT.md](docs/DEVELOPMENT.md)
+- [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)
+- [docs/API.md](docs/API.md)
+- [docs/PLUGIN.md](docs/PLUGIN.md)
+- [docs/SECURITY.md](docs/SECURITY.md)
 
 ## Philosophy
 
