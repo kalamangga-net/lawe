@@ -55,6 +55,12 @@ Node A      Node B
 - [docs/API.md](docs/API.md)
 - [docs/PLUGIN.md](docs/PLUGIN.md)
 - [docs/SECURITY.md](docs/SECURITY.md)
+- [docs/PHILOSOPHY.md](docs/PHILOSOPHY.md)
+- [docs/NON_GOALS.md](docs/NON_GOALS.md)
+- [docs/ROADMAP.md](docs/ROADMAP.md)
+- [docs/CLI.md](docs/CLI.md)
+- [docs/COMPARISON.md](docs/COMPARISON.md)
+- [docs/CONFIGURATION.md](docs/CONFIGURATION.md)
 
 ## Philosophy
 
@@ -66,4 +72,4 @@ Node A      Node B
 
 ## License
 
-MIT License
+[MIT License](LICENSE)
