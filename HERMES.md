@@ -45,6 +45,36 @@
 
    The UI will be available at `http://localhost:3000` (or port set in `.env`).
 
+## Development Workflow
+
+For faster development, consider the following tools and practices:
+
+- **Go backend**: Use [air](https://github.com/cosmtrek/air) for live reload.
+  ```bash
+  # Install air (if not present)
+  go install github.com/cosmtrek/air@latest
+  # Run with hot reload
+  air
+  ```
+  Or use the provided Makefile target: `make dev`.
+
+- **Frontend**: Vite already provides fast hot module replacement. Run `npm run dev` (or `npm start` as defined) for instant updates.
+
+- **Database**: Use Docker Compose to spin up PostgreSQL and NATS quickly:
+  ```bash
+  docker-compose up -d
+  ```
+
+- **Testing**: Run tests frequently with `go test ./...` and `npm test`. Consider using `gotestsum` for richer output.
+
+- **Code formatting**: Enable `gofmt`/`goimports` on save in your editor. Use `golangci-lint` for linting.
+
+- **Pre-commit hooks**: Consider setting up pre-commit to run fmt, vet, and tests.
+
+- **API documentation**: Use Swagger/OpenAPI annotations (e.g., swaggo/swag) to generate docs automatically.
+
+- **Profiling**: Use `go tool pprof` to profile CPU/memory usage.
+
 ## How to Build
 
 ### Backend (Go)
