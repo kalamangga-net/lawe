@@ -1,50 +1,41 @@
-.PHONY: all build run test tidy fmt vet lint
+.PHONY: all build run test tidy fmt vet
 
-# Go parameters
-GOCMD=go
-GOBUILD=$(GOCMD) build
-GOCLEAN=$(GOCMD) clean
-GOTEST=$(GOCMD) test
-GOGET=$(GOCMD) get
-GOMOD=$(GOCMD) mod
-GOFMT=$(GOCMD) fmt
-GOLINT=$(GOCMD) vet
-GOVET=$(GOCMD) vet
-
-# Binary names
-BINARY_NAME=lawe-server
-BINARY_UNIX=$(BINARY_NAME)_unix
-
-# Directories
-SRCDIR=./cmd/lawe-server
-BUILD_DIR=./bin
-
+# Build all binaries
 all: build
 
 build:
-	$(GOBUILD) -o $(BUILD_DIR)/$(BINARY_NAME) -v $(SRCDIR)
+	go build -o bin/lawe-server ./cmd/lawe-server
+	go build -o bin/lawe-agent ./cmd/lawe-agent
+	go build -o bin/lawectl ./cmd/lawectl
 
-run: build
-	$(BUILD_DIR)/$(BINARY_NAME)
+# Run the server (for development)
+run-server:
+	go run ./cmd/lawe-server
 
+# Run the agent (for development)
+run-agent:
+	go run ./cmd/lawe-agent
+
+# Run the CLI (for development)
+run-ctl:
+	go run ./cmd/lawectl
+
+# Run tests
 test:
-	$(GOTEST) -v ./...
+	go test ./...
 
+# Tidy dependencies
 tidy:
-	$(GOMOD) tidy
+	go mod tidy
 
+# Format code
 fmt:
-	$(GOFMT) ./...
+	go fmt ./...
 
+# Vet code
 vet:
-	$(GOVET) ./...
+	go vet ./...
 
-lint: vet
-	# You can add more linters here if needed, e.g., golangci-lint
-
+# Clean binaries
 clean:
-	$(GOCLEAN)
-	rm -rf $(BUILD_DIR)
-	rm -f coverage.out
-
-.PHONY: all build run test tidy fmt vet lint clean
+	rm -rf bin/
