@@ -49,18 +49,19 @@ Node A      Node B
 - Docker
 
 ## Documentation
-
-- [docs/DEVELOPMENT.md](docs/DEVELOPMENT.md)
-- [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)
-- [docs/API.md](docs/API.md)
-- [docs/PLUGIN.md](docs/PLUGIN.md)
-- [docs/SECURITY.md](docs/SECURITY.md)
-- [docs/PHILOSOPHY.md](docs/PHILOSOPHY.md)
-- [docs/NON_GOALS.md](docs/NON_GOALS.md)
-- [docs/ROADMAP.md](docs/ROADMAP.md)
-- [docs/CLI.md](docs/CLI.md)
-- [docs/COMPARISON.md](docs/COMPARISON.md)
-- [docs/CONFIGURATION.md](docs/CONFIGURATION.md)
+Detailed documentation is available in the `docs/` directory:
+- [Development Guide](docs/DEVELOPMENT.md)
+- [Architecture](docs/ARCHITECTURE.md)
+- [API Reference](docs/API.md)
+- [Plugin System](docs/PLUGIN.md)
+- [Security](docs/SECURITY.md)
+- [Philosophy](docs/PHILOSOPHY.md)
+- [Non-Goals](docs/NON_GOALS.md)
+- [Roadmap](docs/ROADMAP.md)
+- [CLI Reference](docs/CLI.md)
+- [Comparison with Other Tools](docs/COMPARISON.md)
+- [Configuration](docs/CONFIGURATION.md)
+- [Architecture Decision Records (ADR)](docs/adr/)
 
 ## Philosophy
 
